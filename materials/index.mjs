@@ -15,6 +15,8 @@ export const MATERIALS = [
     fonts: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;600&display=swap" },
   { id: "grimoire", name: "Гримуар", note: "магическая академия", sw: ["#211522","#302735","#BDA46B"], ink: "#E8DECB",
     fonts: "https://fonts.googleapis.com/css2?family=Bad+Script&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" },
+  { id: "aetheria", name: "Этерия", note: "полуночная академия", sw: ["#101a2b","#17243a","#c7a86a"], ink: "#e8edf5",
+    fonts: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" },
   { id: "terminal", name: "Терминал", note: "космическая академия", sw: ["#222d39","#15222c","#99d9e8"], ink: "#edf4f6",
     fonts: "https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Exo+2:wght@600;700;800&family=Golos+Text:wght@400;500;600;700&family=PT+Serif:wght@400;700&family=IBM+Plex+Mono:wght@400;600&display=swap" },
   { id: "cadet", name: "Полевой планшет", note: "кадетская академия", sw: ["#4a5b3c","#e8e6da","#c9a227"], ink: "#26301f",
