@@ -1,0 +1,83 @@
+/* Aetheria — midnight-blue academy journal */
+.dia-diary[data-mat="aetheria"], .dia-mat-scope[data-mat="aetheria"] {
+  color-scheme: dark;
+  --ad-cover: #101a2b; --ad-cover-edge: #09111e;
+  --ad-page: #17243a; --ad-grid: transparent; --ad-margin: #c5a96a;
+  --ad-ink: #e8edf5; --ad-ink-soft: #a9b5c8;
+  --ad-pen: #c7a86a; --ad-pen-2: #e2c98e; --ad-accent: #8eadd6;
+  --ad-rule: rgba(190, 170, 125, .24); --ad-rumor: #a8bfe0; --ad-today: #d7b977;
+  --ad-tab: #0e192a; --ad-tab-ink: #cbd5e3; --ad-tab-on: #1d2c43; --ad-tab-on-ink: #f0e5cc; --ad-tab-on-line: #c7a86a;
+  --ad-field: #101c2e; --ad-field-line: #455773;
+  --ad-f-head: "Cormorant Garamond", Georgia, serif;
+  --ad-f-card: "Manrope", system-ui, sans-serif;
+  --ad-f-body: "Manrope", system-ui, sans-serif;
+  --ad-f-ui: "Manrope", system-ui, sans-serif;
+  --ad-f-hand: "Cormorant Garamond", Georgia, serif;
+  --ad-f-doc: "Manrope", system-ui, sans-serif;
+  --ad-f-note: "Cormorant Garamond", Georgia, serif;
+  --ad-hand-size: 1.02rem; --ad-f-hand-long: var(--ad-f-body); --ad-hand-long-style: normal;
+  --ad-hand-long-size: .96rem; --ad-hand-long-lh: 1.55; --ad-fs-scale: 1; --ad-tabs-clear: 64px;
+  --ad-f-digits: "Manrope", system-ui, sans-serif; --ad-num-variant: tabular-nums;
+  --ad-now-bg: #223550; --ad-now-line: #c7a86a;
+  --ad-note: #1b2b42; --ad-note-line: rgba(199,168,106,.3);
+  --ad-sticker: #23344c; --ad-sticker-ink: #e8edf5; --ad-sticker-line: rgba(199,168,106,.24);
+  --ad-doc: #1b2b42; --ad-doc-ink: #e8edf5; --ad-doc-soft: #a9b5c8; --ad-doc-line: rgba(199,168,106,.25); --ad-stamp: #d7b977;
+  --ad-inner: #1b2b42; --ad-inner-ink: #e8edf5; --ad-inner-line: rgba(199,168,106,.22);
+  --ad-fam-study: #8eadd6; --ad-fam-people: #d5a5ae; --ad-fam-attend: #d7b977; --ad-fam-secret: #a8bfe0;
+  --ad-good: #86c3a2; --ad-bad: #e18d91; --ad-badge-bg: #8b5360; --ad-badge-ink: #fff;
+  --ad-emb-fg: #f0e5cc; --ad-emb-bg: #17243a; --ad-emb-ac: #c7a86a; --ad-scheme: dark;
+  --ad-r-cover: 14px; --ad-r-page: 9px; --ad-r-card: 9px; --ad-r-note: 8px; --ad-r-btn: 7px; --ad-r-field: 7px; --ad-r-chip: 999px;
+  --ad-r-tab: 8px 8px 0 0; --ad-r-ph: 8px;
+  --ad-shadow-surface: 0 18px 48px rgba(0,0,0,.38); --ad-shadow-pop: 0 8px 24px rgba(0,0,0,.35);
+  --ad-shadow-attached: 0 3px 12px rgba(0,0,0,.18); --ad-shadow-doc: var(--ad-shadow-attached); --ad-shadow-sticker: var(--ad-shadow-attached);
+  --ad-focus-ring: 2px solid #d7b977; --ad-sel-bg: rgba(142,173,214,.16);
+  --ad-case-border: 1px solid rgba(199,168,106,.35); --ad-case-glow: inset 0 0 0 1px rgba(255,255,255,.025);
+  --ad-spine-w: 7px;
+  --ad-surface-img: radial-gradient(ellipse at 20% 0%, rgba(142,173,214,.07), transparent 55%);
+  --ad-surface-size: 100% 100%; --ad-surface-edge: inset 0 0 0 1px rgba(199,168,106,.13);
+  --ad-margin-w: 0px; --ad-margin-x: var(--ad-md-line); --ad-margin-op: .32; --ad-pad-left: var(--ad-md-text);
+  --ad-plain-img: none; --ad-title-rule: 0 none; --ad-title-rule-pad: 0;
+  --ad-head-case: none; --ad-head-track: .04em; --ad-h2-size: 2.15rem; --ad-h2-style: normal; --ad-hand-tilt: 0deg;
+  --ad-sec-h-size: .72rem; --ad-sec-h-weight: 700; --ad-sec-h-ink: #d7b977; --ad-name-weight: 700; --ad-c-name-size: 1.55rem;
+  --ad-date-size: 3.2rem; --ad-date-ink: #e0c58b; --ad-cd-ink: #d7b977; --ad-cd-size: 1.65rem;
+  --ad-marker-w: 5px; --ad-marker-h: 18px; --ad-marker-r: 3px; --ad-marker-ring: none; --ad-marker-rotate: 0deg;
+  --ad-take-weight: 700; --ad-done-opacity: .68; --ad-strip-w: 3px;
+  --ad-verdict-bg: rgba(142,173,214,.08); --ad-verdict-strip: 3px; --ad-verdict-line: 1px solid rgba(199,168,106,.25);
+  --ad-warn-pad: 12px 14px; --ad-warn-border: 1px solid rgba(225,141,145,.35); --ad-warn-strip: 0px; --ad-warn-bg: rgba(225,141,145,.06); --ad-warn-pos: relative; --ad-warn-mark-display: none; --ad-warn-mark: #e18d91;
+  --ad-gr-head-display: grid; --ad-gr-dash: "—";
+  --ad-f-subj: "Cormorant Garamond", Georgia, serif; --ad-subj-weight: 600; --ad-gr-subj-size: 1.35rem; --ad-now-subject-size: 1.55rem; --ad-nx-size: 1.25rem; --ad-sched-subj-size: 1.18rem;
+  --ad-av-bg: #263b57; --ad-av-ink: #e0c58b; --ad-av-r: 50%; --ad-av-border: 1px solid rgba(199,168,106,.38);
+  --ad-rel-display: block; --ad-sep-display: none; --ad-from-display: block; --ad-from-ink: #a8bfe0;
+  --ad-f-pers: "Cormorant Garamond", Georgia, serif; --ad-pers-size: 16px;
+  --ad-f-pname: "Cormorant Garamond", Georgia, serif; --ad-pname-size: 1.3rem; --ad-rel-ink: #a8bfe0; --ad-secret-sign-op: 0;
+  --ad-head-ink: #f0e5cc; --ad-head-title-font: 600 1.35rem/1.1 var(--ad-f-head); --ad-head-title-track: .08em; --ad-head-title-case: none;
+  --ad-head-rule-display: block; --ad-head-rule: #c7a86a;
+  --ad-h2-weight: 600; --ad-h2-pad: 14px; --ad-h2-rule-display: block; --ad-h2-rule-w: 90px; --ad-h2-rule-h: 8px; --ad-h2-rule-bottom: 0px;
+  --ad-f-date: "Cormorant Garamond", Georgia, serif; --ad-date-weight: 700;
+  --ad-doc-title-font: var(--ad-f-head); --ad-doc-title-weight: 600; --ad-doc-title-size: 1.55rem;
+  --ad-f-sect: "Manrope", system-ui, sans-serif; --ad-mp-font: "Manrope", system-ui, sans-serif; --ad-mp-border: rgba(199,168,106,.3);
+  --ad-ph-bg: #101c2e; --ad-ph-border: 1px solid rgba(199,168,106,.35); --ad-ph-inset: 3px; --ad-ph-shadow: none;
+  --ad-ph-filter: none; --ad-ph-rot-a: 0deg; --ad-ph-rot-b: 0deg;
+  --ad-was-deco: line-through; --ad-mark-sep: "·"; --ad-mark-gap: 8px; --ad-tag-sep: "·"; --ad-st-basis: 100%; --ad-st-ml: 0px; --ad-was-after: " →";
+  --ad-rel-why-prefix: "обновлено "; --ad-said-prefix: "из ленты"; --ad-said-bar: 0px; --ad-prefix-font: italic .86rem/1.35 var(--ad-f-body);
+  --ad-doc-mark-display: block; --ad-sticker-rotate: 0deg; --ad-sticker-rotate-even: 0deg; --ad-sticker-border: 1px solid var(--ad-sticker-line);
+  --ad-sticker-pad: 10px 12px; --ad-sticker-bg-even: #23344c; --ad-sticker-bg-3n: #1b2b42;
+  --ad-head-title-bg: none; --ad-head-title-ink: #e0c58b; --ad-head-title-pad: 0; --ad-head-title-border: 0 none; --ad-head-title-shadow: none;
+  --ad-stamp-display: block; --ad-stamp-top: -22px; --ad-stamp-right: 0; --ad-stamp-font: 700 .68rem/1.5 "Manrope", sans-serif;
+  --ad-stamp-pad: 2px 8px; --ad-stamp-bg: #263b57; --ad-stamp-border: 1px solid rgba(199,168,106,.5); --ad-stamp-r: 999px; --ad-stamp-rotate: 0deg; --ad-stamp-case: uppercase; --ad-stamp-track: .1em;
+}
+.dia-diary[data-mat="aetheria"] .dia-page,
+.dia-mat-scope[data-mat="aetheria"] .dia-page {
+  background-image: linear-gradient(135deg, rgba(142,173,214,.035), transparent 45%);
+}
+.dia-diary[data-mat="aetheria"] .academy-btn,
+.dia-mat-scope[data-mat="aetheria"] .academy-btn {
+  transition: background-color .18s ease, border-color .18s ease, transform .18s ease;
+}
+.dia-diary[data-mat="aetheria"] .academy-btn:hover,
+.dia-mat-scope[data-mat="aetheria"] .academy-btn:hover { border-color: var(--ad-pen); }
+.dia-diary[data-mat="aetheria"] .academy-btn-main,
+.dia-mat-scope[data-mat="aetheria"] .academy-btn-main { background: var(--ad-pen); color: #101a2b; border-color: var(--ad-pen); }
+@media (max-width: 600px) {
+  .academy-panel.dia-diary[data-mat="aetheria"] { border-radius: 0 0 12px 12px; }
+}
